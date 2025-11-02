@@ -706,3 +706,97 @@ input[type="radio"] {
 
 
 
+/**** DISEÑO RESPONSIVE **/
+
+/* Tablets */
+@media (max-width: 768px) {
+  .navbar-brand {
+    font-size: 4rem;
+  }
+
+  .navbar-subtitle {
+    font-size: 1.1rem;
+  }
+
+  .navbar-icons i {
+    font-size: 1.3rem;
+  }
+}
+
+
+@media (max-width: 576px) {
+  .mega-menu {
+    padding: 20px 15px;
+  }
+
+  .mega-column h5 {
+    font-size: 0.8rem;
+  }
+
+  .mega-column ul li {
+    font-size: 0.8rem;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .carousel {
+    height: 40vh; /* menos alto en móvil */
+  }
+
+  .carousel-text h2 {
+    font-size: 2rem;
+  }
+
+  .carousel-text p {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .carousel {
+    height: 30vh;
+  }
+
+  .carousel-text h2 {
+    font-size: 1.5rem;
+  }
+
+  .carousel-text p {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .full-background {
+    padding-left: 3%;
+    padding-right: 3%;
+  }
+
+  .sandalias-container {
+    padding-left: 5%;
+    padding-right: 5%;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer-top {
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .credits {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .footer-bottom .brands img {
+    width: 150px;
+  }
+}
