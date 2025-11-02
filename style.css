@@ -1,0 +1,708 @@
+/* ===== NAVBAR ===== */
+.navbar {
+  height: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  /* Posición fija */
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  width: 100vw;  /* en lugar de 100% */
+  box-sizing: border-box; /* para que padding/border no afecten */
+
+  /* Fondo animado tipo nube */
+  background: linear-gradient(120deg, #87ceeb, #89bbec, #ffffff, #87ceeb);
+  background-size: 400% 400%;
+  animation: cloudShift 30s linear infinite;
+
+  /* Sombra */
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  border-bottom: 1px solid #ddd;
+}
+
+/* Animación del fondo */
+@keyframes cloudShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+
+
+/* ===== TEXTO ===== */
+.navbar-brand,
+.navbar-subtitle {
+  display: inline-block;
+  text-transform: uppercase;
+  line-height: 1;
+  color: #000; /* siempre negro */
+}
+
+.navbar-brand {
+  font-size: 5rem;
+  font-weight: 700;
+  letter-spacing: 4px;
+}
+
+.navbar-subtitle {
+  font-size: 1.2rem;
+  font-weight: 400;
+  letter-spacing: 2px;
+  margin-top: 0.8rem;
+}
+
+/* ===== ICONOS ===== */
+.navbar-icons {
+  position: absolute; /* ahora relativo al navbar */
+  top: 10px;          /* un poco más arriba */
+  right: 20px;        /* más a la derecha */
+  z-index: 10;
+}
+
+.navbar-icons i {
+  color: #000;
+  cursor: pointer;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.navbar-icons i:hover {
+  color: #555;
+  transform: scale(1.1); /* pequeño efecto hover */
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 576px) {
+  .navbar {
+    height: auto;
+    padding: 1.5rem 0;
+  }
+
+  .navbar-brand {
+    font-size: 3rem;
+  }
+
+  .navbar-subtitle {
+    font-size: 1rem;
+  }
+
+  .navbar-icons {
+    top: 5px;
+    right: 10px;
+  }
+
+  .navbar-icons i {
+    font-size: 1.2rem;
+  }
+}
+
+
+
+
+
+
+
+
+
+/* MENU */
+/* Mega menú oculto por defecto */
+/* Mega menú oculto por defecto */
+.mega-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%; /* ancho completo del navbar */
+  background-color: #fff;
+  padding: 30px 40px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s ease;
+  z-index: 1000;
+}
+
+/* Mostrar mega menú al hover del contenedor */
+.shop-container:hover .mega-menu {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* Contenido del mega menú */
+.mega-menu-content {
+  display: flex;
+  justify-content: space-between;
+  border-left: 1px solid #e0e0e0; /* línea izquierda de la primera columna opcional */
+}
+
+/* Columnas */
+.mega-column {
+  flex: 1;
+  padding: 0 20px;
+  border-right: 1px solid #e0e0e0;
+}
+
+.mega-column:last-child {
+  border-right: none; /* quitar línea de la última columna */
+}
+
+.mega-column h5 {
+  font-weight: 700;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+  color: #555; /* gris para títulos */
+}
+
+.mega-column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.mega-column ul li {
+  margin-bottom: 12px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  color: #888; /* gris más claro para subcategorías */
+  transition: color 0.2s ease;
+}
+
+.mega-column ul li:hover {
+  color: #000; /* hover más destacado */
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .mega-menu-content {
+    flex-direction: column;
+    border-right: none;
+  }
+  .mega-column {
+    border-right: none;
+    padding: 10px 0;
+  }
+}
+/* ===== SHOP LINK ===== */
+.shop-menu {
+  text-decoration: none;   /* quita la raya subrayada */
+  color: #000;             /* color negro */
+  font-weight: 600;        /* un poco más fuerte */
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: color 0.3s ease;
+}
+
+/* Hover opcional */
+.shop-menu:hover {
+  color: #444;             /* leve cambio al pasar el mouse */
+}
+
+
+#miCarrusel img {
+  height: 800px; /* Ajusta la altura que quieras */
+  object-fit: cover; /* Para que la imagen se recorte y no se deforme */
+}
+
+
+/* COLOR DE FONDO*/
+
+@keyframes gradientTextCloud {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+
+  .animated-gradient-cloud {
+    background: linear-gradient(120deg, #ff80b5, #a8e6cf, #000000, #ff80b5);
+    background-size: 400% 400%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: gradientTextCloud 40s ease infinite; /* Muy lento */
+    font-size: 90px;
+    font-weight: bold;
+    text-transform: uppercase;
+  }
+
+
+
+/**** TÍTULO DE IMÁGENES*/
+
+.image-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.image-title {
+  position: absolute;
+  bottom: 8%;
+  left: 50%;
+  transform: translateX(-50%);
+  color: white;
+  font-size: 2.8rem;
+  font-weight: 400;
+  font-family: 'Playfair Display', 'Georgia', serif;
+  text-transform: none;
+  letter-spacing: 1px;
+  text-shadow: none;
+  border-bottom: 1px solid white;
+  padding-bottom: 5px;
+}
+
+/*** MODA BLUE */
+
+
+
+/* ===== Sin flechas ===== */
+.carousel-control-prev,
+.carousel-control-next {
+  display: none;
+}
+
+/* ===== Indicadores elegantes ===== */
+.carousel-indicators button {
+  background-color: white;
+  opacity: 0.7;
+}
+
+.carousel-indicators .active {
+  opacity: 1;
+}
+
+
+/**** FONDO****/
+
+/**** FONDO****/
+
+/* ===== Fondo de pantalla completa con separación arriba ===== */
+.full-background {
+  width: 100vw;
+  height: 100vh;
+  background-image: url('Blue/fondo.jpg'); /* tu foto de fondo */
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;       
+  justify-content: flex-start; 
+  padding-left: 10%;       /* separa un poco el carrusel del borde izquierdo */
+  overflow: hidden;
+
+  margin-top: 30px;        /* espacio con el contenido anterior */
+}
+
+
+
+/* Imagen principal */
+.image-wrapper {
+  margin-top: 5px;       
+  display: flex;
+  justify-content: flex-start;  /* alineada a la izquierda */
+}
+
+.original-image {
+  display: block;
+  max-width: 900px;          
+  height: auto;            
+  transform: translateX(-3%);  /* desplaza la imagen hacia la izquierda */
+}
+
+/* FOTOS SANDALIAS: respetando tus modificaciones */
+.sandalias-container {
+  display: flex;
+  flex-direction: column; /* apila verticalmente las imágenes */
+  align-items: flex-start; 
+  gap: 0; 
+}
+
+.image-sandalias,
+.image-sandalias-negras {
+  display: flex;
+  justify-content: flex-end; /* 👉 los corre a la derecha */
+   width: 100%;  
+}
+
+
+.Sandalias-blancas {
+  display: block;
+  max-width: 675px;
+  height: auto;
+  transform: translateX(-4%);
+}
+
+.Sandalias-negras {
+  display: block;
+  max-width: 675px;
+  height: auto;
+  transform: translateX(-4%);
+}
+
+/* ===== Diseño Responsivo ===== */
+
+/* Tablets / pantallas medianas */
+@media (max-width: 1024px) {
+  .original-image {
+    max-width: 80%;           /* se adapta al ancho disponible */
+    transform: translateX(0); /* no mover tanto a la izquierda */
+  }
+
+  .Sandalias-blancas,
+  .Sandalias-negras {
+    max-width: 80%;           /* ajusta tamaño de las sandalias */
+    transform: translateX(0); /* no se cortan hacia la izquierda */
+  }
+
+  .sandalias-container {
+    align-items: center;      /* centra las sandalias en pantallas más chicas */
+    padding-right: 5%;        /* evita que se corten en el borde derecho */
+  }
+}
+
+/* Móviles / pantallas chicas */
+@media (max-width: 768px) {
+  .full-background {
+    padding-left: 5%;         /* reduce separación para móviles */
+  }
+
+  .original-image {
+    max-width: 95%;           /* se adapta al 95% del contenedor */
+    transform: translateX(0);
+  }
+
+  .Sandalias-blancas,
+  .Sandalias-negras {
+    max-width: 95%;           /* se ajustan al ancho de pantalla */
+    transform: translateX(0);
+  }
+
+  .sandalias-container {
+    align-items: center;      /* centra las sandalias */
+    padding-right: 5%;        /* evita cortes en el borde */
+  }
+
+  .image-sandalias,
+  .image-sandalias-negras {
+    justify-content: center;  /* alineación centrada en móvil */
+  }
+}
+
+/* Pantallas muy pequeñas / móviles verticales */
+@media (max-width: 480px) {
+  .original-image,
+  .Sandalias-blancas,
+  .Sandalias-negras {
+    max-width: 100%;          /* ocupan todo el ancho disponible */
+  }
+  
+  .full-background {
+    padding-left: 3%;
+    padding-right: 3%;
+  }
+}
+
+.image-section {
+  position: relative;
+  top: 30px; /* Sube el contenido */
+}
+
+.imagen-jeans {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin-top: 25px; /* 🔽 Bajar imagen */
+}
+
+/** ULTIMO CARROUSEL*/
+
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+
+
+.carousel {
+  width: 100vw;           /* ocupa todo el ancho de la pantalla */
+  height: 60vh;            /* 🔹 menos alto, tipo banner */
+  overflow: hidden;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #000;
+}
+
+.slides {
+  display: flex;
+  width: 300%;             /* 100% x número de imágenes */
+  height: 100%;
+  transition: all 0.6s ease;
+}
+
+.slide {
+  width: 100%;
+  flex-shrink: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;       /* llena todo el área sin deformar */
+}
+
+/* Ocultar los radio buttons */
+input[type="radio"] {
+  display: none;
+}
+
+/* Movimiento del carrusel */
+#img-1:checked ~ .first { margin-left: 0; }
+#img-2:checked ~ .first { margin-left: -100%; }
+#img-3:checked ~ .first { margin-left: -200%; }
+
+/* Navegación manual */
+.navigation-manual {
+  position: absolute;
+  width: 100%;
+  bottom: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.manual-btn {
+  border: 2px solid white;
+  padding: 6px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.manual-btn:hover {
+  background: white;
+}
+
+
+/*** TEXTO ***/
+
+.carousel {
+  position: relative; /* necesario para posicionar el texto */
+  width: 100vw;
+  height: 60vh;
+  overflow: hidden;
+}
+
+.carousel-text {
+  position: absolute;
+  top: 50%;       /* centrado vertical */
+  left: 50%;      /* centrado horizontal */
+  transform: translate(-50%, -50%);
+  color: white;
+  text-align: center;
+  z-index: 10;    /* por encima de las imágenes */
+  font-family: 'Arial', sans-serif;
+}
+
+.carousel-text h2 {
+  font-size: 3rem;
+  margin: 0;
+}
+
+.carousel-text p {
+  font-size: 1.5rem;
+  margin: 0;
+}
+
+
+/*** FOOTER ***/
+
+.footer {
+  background-color: #000000;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  padding: 40px 20px 20px 20px;
+  width: 100vw;        /* ancho de la ventana */
+  box-sizing: border-box; /* padding no rompe el ancho */
+}
+
+.footer a {
+  color: #fff;
+  text-decoration: none;
+  display: block;
+  margin: 5px 0;
+  font-size: 0.9rem;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+.footer-top {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  justify-content: space-between;
+}
+
+.footer-column {
+  flex: 1 1 180px;
+}
+
+.footer-column h4 {
+  margin-bottom: 10px;
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+.social-icons a img,
+.app-icons a img {
+  width: 24px;
+  margin-right: 10px;
+  vertical-align: middle;
+}
+
+.newsletter form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.newsletter input {
+  padding: 8px;
+  border: none;
+  border-radius: 4px;
+}
+
+.newsletter button {
+  padding: 8px;
+  border: none;
+  border-radius: 4px;
+  background-color: #fff;
+  color: #000;
+  cursor: pointer;
+}
+
+.footer-bottom {
+  border-top: 1px solid #444;
+  margin-top: 20px;
+  padding-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-bottom .brands img {
+  height: 24px;
+  margin-right: 15px;
+}
+
+.footer-bottom .credits {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-bottom .credits img {
+  height: 40px;
+}
+
+/*** ÍCONOS **/
+
+.social-icons,
+.app-icons {
+  display: flex;
+  justify-content: flex-start; /* o center, según tu diseño */
+  gap: 10px; /* espacio entre íconos */
+}
+
+.social-icons a,
+.app-icons a {
+  color: #fff;
+  font-size: 1.5rem;
+  transition: color 0.3s;
+}
+
+.social-icons a:hover,
+.app-icons a:hover {
+  color: #ff69b4;
+}
+
+.credits {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 30px;
+  border-top: 1px solid #333;
+  padding-top: 15px;
+}
+
+.credits p {
+  margin: 0;
+  font-size: 0.85rem;
+}
+
+.credits i {
+  font-size: 1.5rem;
+  color: #fff;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.credits i:hover {
+  color: #ff69b4; /* o tu color de acento */
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 0 10px 0; /* espacio arriba y abajo */
+}
+
+.footer-bottom .brands img {
+  width: 210px; /* ajustá el tamaño según tu gusto */
+  height: auto;
+  filter: brightness(0) invert(1); /* para que se vea blanco sobre fondo oscuro */
+  transition: transform 0.3s ease;
+}
+
+
+.credits {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px; /* separa el texto del ícono */
+  border-top: 1px solid #333;
+  margin-top: 10px;
+  padding: 15px 0;
+}
+
+.credits p {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #fff;
+}
+
+.credits i {
+  font-size: 1.4rem;
+  color: #fff;
+  transition: color 0.3s;
+}
+
+.credits i:hover {
+  color: #ff69b4;
+}
+
+
+

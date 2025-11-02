@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kosiuko</title>
+
+  <!-- Favicon -->
+ <link rel="icon" href="Fotos/logo.png" type="image/x-icon">
+
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
+  <!-- Tu hoja de estilos -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar position-relative">
+  <div class="container d-flex justify-content-center align-items-center">
+
+    <!-- Título centrado -->
+    <div class="text-center flex-grow-1">
+      <a class="navbar-brand d-block animated-gradient-cloud" href="#">K O S I U K O</a>
+
+      <div class="navbar-subtitle">
+       <!-- Contenedor Shop + Mega menú -->
+<div class="shop-container">
+  <a href="#" class="shop-menu">Shop</a> &nbsp;|&nbsp; <span>SUMMER 2026</span>
+
+  <!-- Mega Menu -->
+<div class="mega-menu">
+  <div class="mega-menu-content container d-flex justify-content-between">
+
+    <div class="mega-column">
+      <h5>Clothing</h5>
+      <ul>
+        <li>Bodies & Tops</li>
+        <li>Dresses & Jumpsuits</li>
+        <li>Skirts & Shorts</li>
+        <li>Bikinis</li>
+        <li>Pants</li>
+        <li>Outerwear</li>
+        <li>SALE</li>
+      </ul>
+    </div>
+
+    <div class="mega-column">
+      <h5>Accessories</h5>
+      <ul>
+        <li>Footwear</li>
+        <li>Bags</li>
+        <li>Belts</li>
+        <li>Jewelry</li>
+        <li>Hats & Scarves</li>
+        <li>SALE</li>
+      </ul>
+    </div>
+
+    <div class="mega-column">
+      <h5>Collections</h5>
+      <ul>
+        <li>W25 Collection</li>
+        <li>W25 Drop 2</li>
+        <li>W25 Drop 1</li>
+        <li>G24 Collection</li>
+        <li>W24 Collection</li>
+        <li>Sale Outlet</li>
+      </ul>
+    </div>
+
+  </div>
+</div>
+
+
+    <!-- Íconos a la derecha arriba -->
+    <div class="navbar-icons d-flex gap-3 align-items-center">
+      <i class="bi bi-search fs-4"></i>
+      <i class="bi bi-person fs-4"></i>
+      <i class="bi bi-heart fs-4"></i>
+      <i class="bi bi-bag fs-4"></i>
+    </div>
+  </div>
+</nav>
+
+<!-- Carrusel de Bootstrap -->
+<div id="miCarrusel" class="carousel slide" data-bs-ride="carousel">
+  <!-- Indicadores -->
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#miCarrusel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#miCarrusel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#miCarrusel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+
+  <div class="carousel-inner">
+
+    <!-- Slide 1 con texto -->
+    <div class="carousel-item active">
+      <img src="Fotos/vestido.jpg" class="d-block w-100" alt="Imagen 1">
+      <div class="carousel-caption top-right-caption">
+        <p class="modern-caption">
+        </p>
+      </div>
+    </div>
+
+    <!-- Slide 2 con título SHORT -->
+   <div class="carousel-item">
+     <img src="Fotos/sandia.jpg" class="d-block w-100" alt="Imagen 2">
+   </div>
+
+
+    <!-- Slide 3 sin texto -->
+    <div class="carousel-item">
+      <img src="Fotos/chica_verano.jpg" class="d-block w-100" alt="Imagen 3">
+    </div>
+
+  </div>
+
+  <!-- Controles -->
+  <button class="carousel-control-prev" type="button" data-bs-target="#miCarrusel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Anterior</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#miCarrusel" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Siguiente</span>
+  </button>
+</div>
+
+
+
+
+
+<div style="display: flex; justify-content: space-between; align-items: center; padding: 20px;">
+  <!-- Lado izquierdo -->
+  <div style="font-family: 'Bebas Neue', sans-serif; font-size: 80px; color: black; letter-spacing: 3px; text-transform: uppercase;">
+  SUMMER 2026
+  </div>
+
+  <!-- Lado derecho -->
+  <div style="font-family: 'Kosiuko', sans-serif; font-size: 30px; color: black; text-transform: uppercase;">
+    Join Us
+  </div>
+</div>
+
+<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0; width: 100vw; margin: 0; padding: 0;">
+  <!-- Columna izquierda -->
+  <div class="image-container">
+  <img src="Fotos/bikini.jpg" alt="Foto 1">
+  <div class="image-title">Bikinis</div>
+  </div>
+
+
+  <!-- Columna derecha -->
+  <div class="image-container">
+    <img src="Fotos/vestidoverde.jpg" alt="Foto 2" style="width: 100%; height: 100%; object-fit: cover;">
+    <div class="image-title">Dresses</div>
+  </div>
+</div>
+
+<!-- Espacio entre secciones -->
+<div style="height: 25px;"></div>
+
+<!-- Imagen aparte debajo -->
+<div style="width: 100vw; margin: 10; padding: 0;">
+  <div class="image-container">
+  <img src="Blue/Ropa de moda verano 2020 mujer.jpg" alt="Accesorios" style="width: 100%; height: auto; display: block;">
+  <div class="image-title">NEW IN</div>
+</div>
+</div>
+
+
+<!--MODA AZUL-->
+
+
+
+<!-- Sección completa con fondo -->
+<div class="full-background">
+  <!-- Imagen principal desplazada a la izquierda -->
+  <div class="image-wrapper">
+    <img src="Blue/dos_chicas.jpg" alt="Imagen original" class="original-image">
+  </div>
+
+  <!-- Sandalias apiladas -->
+  <div class="sandalias-container">
+    <div class="image-sandalias">
+      <img src="Blue/sandalias_blancas.jpg" alt="Sandalias blancas" class="Sandalias-blancas">
+    </div>
+    <div class="image-sandalias-negras">
+      <div class="image-container">
+      <img src="Blue/sandalias_negras.jpg" alt="Sandalias negras" class="Sandalias-negras">
+      <div class="image-title">Shoes</div>
+      </div>
+   </div>
+  </div>
+ </div>
+
+
+<section class="image-section">
+  <div class="image-container">
+    <img src="Blue/texto.png" alt="Descripción de la imagen">
+  </div>
+</section>
+
+
+<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0; width: 100vw; margin: 0; padding: 0;">
+  <!-- Columna izquierda -->
+  <div class="image-container">
+  <img src="Fotos/short.jpg" alt="Foto 1">
+  
+  </div>
+
+
+  <!-- Columna derecha -->
+  <div class="image-container">
+    <img src="Fotos/rubia.jpg" alt="Foto 2" style="width: 100%; height: 100%; object-fit: cover;">
+    
+  </div>
+</div>
+
+<div style="width: 100vw; margin: 10; padding: 0;">
+  <div class="image-container">
+  <img src="Fotos/jenashort.jpg" alt="Accesorios" class="imagen-jeans" style="width: 100%; height: auto; display: block;">
+  <div class="image-title">Shorts</div>
+ 
+</div>
+</div>
+
+<section class="image-section">
+  <div class="image-container">
+    <img src="Blue/texto2.png" alt="Descripción de la imagen">
+  </div>
+</section>
+
+<section class="carousel">
+  <div class="slides">
+    <input type="radio" name="radio-btn" id="img-1" checked>
+    <input type="radio" name="radio-btn" id="img-2">
+    <input type="radio" name="radio-btn" id="img-3">
+
+    <div class="slide first">
+      <img src="Fotos/Wanted5.jpg" alt="Jeans 1">
+    </div>
+    <div class="slide">
+      <img src="Blue/BAFWEEK-Jornada-7-Kosiuko-18.jpg" alt="Jeans 2">
+    </div>
+    <div class="slide">
+      <img src="Fotos/wanted4.jpg" alt="Jeans 3">
+    </div>
+
+    <!-- Controles de navegación -->
+    <div class="navigation-manual">
+      <label for="img-1" class="manual-btn"></label>
+      <label for="img-2" class="manual-btn"></label>
+      <label for="img-3" class="manual-btn"></label>
+    </div>
+  </div>
+
+   <!-- Texto fijo sobre el carrusel -->
+  <div class="carousel-text">
+    <h2>WANTED</h2>
+    <p>New Style</p>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-column">
+      <h4>POLICIES</h4>
+      <a href="#">HOW TO BUY</a>
+      <a href="#">SHIPPING & TRACKING</a>
+      <a href="#">PAYMENT METHODS</a>
+      <a href="#">EXCHANGES & RETURNS</a>
+      <a href="#">FAQ</a>
+    </div>
+
+    <div class="footer-column">
+      <h4>ABOUT US</h4>
+      <a href="#">ABOUT KOSIUKO</a>
+      <a href="#">CAREERS</a>
+      <a href="#">STORES</a>
+    </div>
+
+    <div class="footer-column">
+      <h4>CUSTOMER SERVICE</h4>
+      <a href="#">CONTACT</a>
+      <a href="#">INQUIRIES</a>
+      <a href="#">SIZE GUIDE</a>
+      <a href="#">CANCEL YOUR ORDER</a>
+    </div>
+
+    <div class="footer-column">
+      <h4>FOLLOW US</h4>
+  <div class="social-icons">
+    <a href="#"><i class="bi bi-instagram"></i></a>
+    <a href="#"><i class="bi bi-youtube"></i></a>
+    <a href="#"><i class="bi bi-tiktok"></i></a>
+    <a href="#"><i class="bi bi-spotify"></i></a>
+    <a href="#"><i class="bi bi-facebook"></i></a>
+    <a href="#"><i class="bi bi-linkedin"></i></a>
+  </div>
+
+  <h4>DOWNLOAD OUR APP</h4>
+  <div class="app-icons">
+    <a href="#"><i class="bi bi-apple"></i></a>
+    <a href="#"><i class="bi bi-android2"></i></a>
+  </div>
+</div>
+
+    <div class="footer-column newsletter">
+      <h4>NEWSLETTER</h4>
+      <form>
+        <input type="email" placeholder="Tu email">
+        <button type="submit">Suscribirse</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Logo centrado -->
+  <div class="footer-bottom">
+    <div class="brands">
+      <img src="Fotos/logo.png" alt="Kosiuko">
+    </div>
+  </div>
+
+  <!-- Créditos separados abajo -->
+  <div class="credits">
+    <p>&copy; 2025 Improntus.</p>
+    <i class="bi bi-qr-code-scan"></i>
+  </div>
+</footer>
+
+
+
+
+
+<!--Carrousel-->
+<script>
+let counter = 1;
+const totalSlides = 3; // cantidad de imágenes
+
+setInterval(() => {
+    document.getElementById('img-' + counter).checked = true;
+    counter++;
+    if(counter > totalSlides) counter = 1;
+}, 3000); // cambia de imagen cada 3 segundos
+</script>
+
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
